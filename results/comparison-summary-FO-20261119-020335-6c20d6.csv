@@ -1,0 +1,2 @@
+﻿"run_id","checked_utc","attempted_total","ack_old_primary","ack_new_primary","ack_total","ack_present","ack_missing","old_primary_ack_missing","unconfirmed_total","unconfirmed_present","unconfirmed_absent","database_rows_for_this_run"
+"FO-20261119-020335-6c20d6","2026-11-19T02:13:45.9160025Z","206","33","173","206","206","0","0","0","0","0","206"
